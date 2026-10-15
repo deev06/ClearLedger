@@ -1,0 +1,15 @@
+package com.clearledger.exceptions.domain;
+
+public enum ExceptionType {
+    MISSING_INTERNAL,
+    MISSING_COUNTERPARTY,
+    AMOUNT_MISMATCH,
+    QUANTITY_MISMATCH,
+    PRICE_MISMATCH,
+    CURRENCY_MISMATCH,
+    DATE_MISMATCH,
+    ACCOUNT_MISMATCH,
+    INSTRUMENT_MISMATCH,
+    DUPLICATE_RECORD,
+    INVALID_RECORD
+}

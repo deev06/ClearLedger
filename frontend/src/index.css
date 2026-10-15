@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #F7F6F2;
+    --surface: #FFFFFF;
+    --surface-subtle: #F0F0EA;
+    --foreground: #222824;
+    --muted-foreground: #737B75;
+    --border: #E2E4DC;
+    --sage: #DDEBE0;
+    --sage-ink: #285742;
+    --powder-blue: #E2ECF6;
+    --lavender: #EAE4F4;
+    --peach: #F7E6D9;
+    --success: #2D6A4F;
+    --warning: #8A5A14;
+    --danger: #A23B3B;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  /* Accessible focus ring */
+  *:focus-visible {
+    outline: 2px solid var(--sage-ink);
+    outline-offset: 2px;
+  }
+}
+
+/* Tabular numerals for financial alignment */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth subtle transitions */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
