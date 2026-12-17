@@ -24,3 +24,7 @@ coverage/
 # Logs and local database storage
 *.log
 local-data/
+
+AGENTS.md
+README_START_HERE.md
+prompts/
