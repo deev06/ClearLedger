@@ -19,4 +19,4 @@ Record decisions that materially affect design. Keep entries concise.
 ## ADR-003 — Synthetic data only
 
 - **Status:** Accepted
-- **Decision:** Use the supplied artificial CSVs. Do not connect to real financial systems or imply affiliation with Apollo.
+- **Decision:** Use the supplied artificial CSVs. Do not connect to real financial systems.

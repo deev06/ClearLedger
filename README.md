@@ -3,7 +3,7 @@
 ClearLedger is a portfolio-grade trade reconciliation and exception-management application built as a clean modular monolith. It provides operations teams with deterministic matching, row-level CSV validation, repeatable SHA-256 duplicate protection, field discrepancy analysis, and an append-only audit trail for exception lifecycle resolution.
 
 > [!NOTE]
-> ClearLedger is a simulated educational product using generated synthetic CSV fixtures. It does not connect to live financial institutions and does not imply Apollo affiliation or endorsement.
+> ClearLedger is a simulated educational product using generated synthetic CSV fixtures. It does not connect to live financial institutions.
 
 ---
 
